@@ -1,0 +1,449 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f7;
+    --text-primary: #1d1d1f;
+    --text-secondary: #86868b;
+    --text-link: #0071e3;
+    --text-link-hover: #0077ed;
+    --border-color: #d2d2d7;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.47059;
+    letter-spacing: -0.022em;
+    min-height: 100vh;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   HEADER & NAVIGATION
+   ============================================ */
+
+header {
+    background-color: rgba(184, 124, 231, 0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 0.5px solid var(--border-color);
+    height: auto;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: -0.003em;
+    line-height: 1.08349;
+    margin: 0;
+    padding: 44px 0 20px;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+/* Navigation */
+nav {
+    background: transparent;
+    text-align: center;
+    margin: 0 auto;
+    max-width: 1024px;
+    padding: 0 22px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    background: transparent;
+    border: none;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    transition: opacity 0.3s ease;
+    width: auto;
+}
+
+nav ul li:hover {
+    opacity: 0.7;
+}
+
+nav ul li a {
+    color: var(--text-primary);
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    padding: 12px 22px;
+    text-decoration: none;
+    text-transform: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--text-link);
+    opacity: 1;
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+
+main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 80px 22px;
+    position: relative;
+}
+
+/* Content sections with proper spacing */
+main > *:not(.hero-section) {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero Section - Two Column Layout */
+.hero-section {
+    background-color: var(--bg-secondary);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 60px auto;
+    max-width: 100%;
+    padding: 40px;
+    box-shadow: var(--shadow);
+}
+
+.hero-image {
+    flex: 0 0 auto;
+    width: 40%;
+    min-width: 300px;
+}
+
+.hero-image img {
+    border-radius: 12px;
+    display: block;
+    height: auto;
+    margin: 0;
+    max-width: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+    width: 100%;
+}
+
+.hero-image img:hover {
+    opacity: 0.9;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero-content p {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.47059;
+    letter-spacing: -0.022em;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    transition: none;
+}
+
+.hero-content p:hover {
+    border: none;
+    box-shadow: none;
+    color: var(--text-primary);
+}
+
+.hero-content a {
+    margin-top: 10px;
+}
+
+/* Regular images (for other pages) */
+main img {
+    border-radius: 0;
+    box-shadow: none;
+    display: block;
+    margin: 60px auto;
+    max-width: 75%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: opacity 0.3s ease;
+}
+
+main img:hover {
+    opacity: 0.9;
+    transform: none;
+}
+
+main p {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.42115;
+    letter-spacing: 0.011em;
+    margin: 1.5em auto;
+    padding: 0;
+    max-width: 85%;
+    transition: none;
+}
+
+main p:hover {
+    border: none;
+    box-shadow: none;
+    color: var(--text-primary);
+}
+
+main p::first-letter {
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    margin: 0;
+    background: none;
+    -webkit-background-clip: unset;
+    -webkit-text-fill-color: inherit;
+    background-clip: unset;
+}
+
+main a {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    color: var(--text-link);
+    display: inline;
+    font-size: inherit;
+    font-weight: 400;
+    letter-spacing: inherit;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    text-transform: none;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+    box-shadow: none;
+    position: relative;
+}
+
+main a:hover {
+    color: var(--text-link-hover);
+    text-decoration: underline;
+    box-shadow: none;
+    transform: none;
+}
+
+main a::before {
+    display: none;
+}
+
+main ul {
+    list-style: none;
+    margin: 40px auto;
+    padding: 0;
+    max-width: 85%;
+}
+
+main ul li {
+    margin: 12px 0;
+}
+
+main ul li a {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    display: inline;
+    padding: 0;
+    color: var(--text-link);
+}
+
+main ul li a:hover {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: var(--text-link-hover);
+    text-decoration: underline;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+footer {
+    background-color: var(--bg-secondary);
+    border-top: 0.5px solid var(--border-color);
+    margin-top: 80px;
+    padding: 34px 22px 21px;
+    text-align: center;
+}
+
+footer p {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.33337;
+    margin: 0;
+    padding: 0;
+    text-transform: none;
+}
+
+footer p::first-letter {
+    font-size: inherit;
+    background: none;
+    -webkit-text-fill-color: inherit;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 17px;
+    }
+    
+    header {
+        padding: 0;
+    }
+    
+    header h1 {
+        font-size: 32px;
+        line-height: 1.125;
+        padding: 32px 22px 16px;
+    }
+    
+    nav {
+        padding: 0 22px;
+    }
+    
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 0;
+    }
+    
+    nav ul li {
+        width: auto;
+        max-width: none;
+    }
+    
+    nav ul li a {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+    
+    main {
+        margin: 0 auto;
+        padding: 40px 22px;
+    }
+    
+    .hero-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 22px;
+    }
+    
+    .hero-image {
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .hero-content {
+        width: 100%;
+    }
+    
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.47059;
+    }
+    
+    main img {
+        margin: 40px auto;
+        max-width: 90%;
+    }
+    
+    main p {
+        font-size: 17px;
+        line-height: 1.47059;
+        padding: 0;
+        max-width: 100%;
+    }
+    
+    main a {
+        font-size: inherit;
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+        padding: 28px 22px 14px;
+    }
+    
+    nav ul li a {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+    
+    main {
+        padding: 32px 22px;
+    }
+    
+    .hero-section {
+        padding: 24px 18px;
+        gap: 24px;
+    }
+    
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+
+/* ============================================
+   SMOOTH SCROLL
+   ============================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ============================================
+   SELECTION COLOR
+   ============================================ */
+
