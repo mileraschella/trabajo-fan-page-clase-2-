@@ -31,9 +31,7 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* ============================================
-   HEADER & NAVIGATION
-   ============================================ */
+
 
 header {
     background-color: rgba(184, 124, 231, 0.8);
@@ -58,7 +56,7 @@ header h1 {
     color: var(--text-primary);
 }
 
-/* Navigation */
+
 nav {
     background: transparent;
     text-align: center;
@@ -109,9 +107,7 @@ nav ul li a:hover {
     opacity: 1;
 }
 
-/* ============================================
-   MAIN CONTENT
-   ============================================ */
+
 
 main {
     max-width: 980px;
@@ -120,13 +116,13 @@ main {
     position: relative;
 }
 
-/* Content sections with proper spacing */
+
 main > *:not(.hero-section) {
     margin-left: auto;
     margin-right: auto;
 }
 
-/* Hero Section - Two Column Layout */
+
 .hero-section {
     background-color: var(--bg-secondary);
     border-radius: 18px;
@@ -191,7 +187,7 @@ main > *:not(.hero-section) {
     margin-top: 10px;
 }
 
-/* Regular images (for other pages) */
+
 main img {
     border-radius: 0;
     box-shadow: none;
@@ -297,9 +293,7 @@ main ul li a:hover {
     text-decoration: underline;
 }
 
-/* ============================================
-   FOOTER
-   ============================================ */
+
 
 footer {
     background-color: var(--bg-secondary);
@@ -328,9 +322,7 @@ footer p::first-letter {
     -webkit-text-fill-color: inherit;
 }
 
-/* ============================================
-   RESPONSIVE DESIGN
-   ============================================ */
+
 
 @media (max-width: 768px) {
     body {
@@ -435,15 +427,7 @@ footer p::first-letter {
     }
 }
 
-/* ============================================
-   SMOOTH SCROLL
-   ============================================ */
 
 html {
     scroll-behavior: smooth;
 }
-
-/* ============================================
-   SELECTION COLOR
-   ============================================ */
-
